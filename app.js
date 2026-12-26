@@ -554,10 +554,10 @@ function renderVideosProject() {
           </div>
 
           <div class="tabs-bar" role="tablist" aria-label="Secciones del proyecto de videos">
-            <button type="button" role="tab" class="tab-btn ${tab === 'guiones' ? 'active' : ''}" data-tab-group="videos" data-tab="guiones">Guiones listos</button>
-            <button type="button" role="tab" class="tab-btn ${tab === 'estrategia' ? 'active' : ''}" data-tab-group="videos" data-tab="estrategia">Estrategia y pilares</button>
-            <button type="button" role="tab" class="tab-btn ${tab === 'calendario' ? 'active' : ''}" data-tab-group="videos" data-tab="calendario">Programación semanal</button>
-            <button type="button" role="tab" class="tab-btn ${tab === 'produccion' ? 'active' : ''}" data-tab-group="videos" data-tab="produccion">Producción y checklist</button>
+            <button type="button" role="tab" aria-selected="${tab === 'guiones' ? 'true' : 'false'}" class="tab-btn ${tab === 'guiones' ? 'active' : ''}" data-tab-group="videos" data-tab="guiones">Guiones listos</button>
+            <button type="button" role="tab" aria-selected="${tab === 'estrategia' ? 'true' : 'false'}" class="tab-btn ${tab === 'estrategia' ? 'active' : ''}" data-tab-group="videos" data-tab="estrategia">Estrategia y pilares</button>
+            <button type="button" role="tab" aria-selected="${tab === 'calendario' ? 'true' : 'false'}" class="tab-btn ${tab === 'calendario' ? 'active' : ''}" data-tab-group="videos" data-tab="calendario">Programación semanal</button>
+            <button type="button" role="tab" aria-selected="${tab === 'produccion' ? 'true' : 'false'}" class="tab-btn ${tab === 'produccion' ? 'active' : ''}" data-tab-group="videos" data-tab="produccion">Producción y checklist</button>
           </div>
         </div>
       </section>
@@ -741,9 +741,9 @@ function renderAdoptionProject() {
           </div>
 
           <div class="tabs-bar" role="tablist" aria-label="Secciones del programa de adopción">
-            <button type="button" role="tab" class="tab-btn ${tab === 'fichas' ? 'active' : ''}" data-tab-group="adopcion" data-tab="fichas">Fichas y plantillas</button>
-            <button type="button" role="tab" class="tab-btn ${tab === 'protocolo' ? 'active' : ''}" data-tab-group="adopcion" data-tab="protocolo">Protocolo (5 pasos)</button>
-            <button type="button" role="tab" class="tab-btn ${tab === 'requisitos' ? 'active' : ''}" data-tab-group="adopcion" data-tab="requisitos">Requisitos y checklist</button>
+            <button type="button" role="tab" aria-selected="${tab === 'fichas' ? 'true' : 'false'}" class="tab-btn ${tab === 'fichas' ? 'active' : ''}" data-tab-group="adopcion" data-tab="fichas">Fichas y plantillas</button>
+            <button type="button" role="tab" aria-selected="${tab === 'protocolo' ? 'true' : 'false'}" class="tab-btn ${tab === 'protocolo' ? 'active' : ''}" data-tab-group="adopcion" data-tab="protocolo">Protocolo (5 pasos)</button>
+            <button type="button" role="tab" aria-selected="${tab === 'requisitos' ? 'true' : 'false'}" class="tab-btn ${tab === 'requisitos' ? 'active' : ''}" data-tab-group="adopcion" data-tab="requisitos">Requisitos y checklist</button>
           </div>
         </div>
       </section>
